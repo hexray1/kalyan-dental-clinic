@@ -1,0 +1,237 @@
+{
+ "slug": "kalyan-dental-clinic",
+ "name": "Kalyan Dental Clinic",
+ "short_name": "Kalyan Dental",
+ "brand_mark": "K",
+ "tagline": "Dental Clinic · Kalyan West",
+ "city": "Kalyan",
+ "area": "Kalyan West, Syndicate",
+ "state": "Maharashtra",
+ "pincode": "421301",
+ "address": "Shop No. 2, Deshmukh Bhavan, Near Axis Bank, Next to Pai General Stores, Syndicate Murbad Road, Kalyan West, Kalyan, Maharashtra 421301",
+ "landmark": "Near Axis Bank, next to Pai General Stores, Syndicate Murbad Road.",
+ "phone_display": "072080 17597",
+ "phone_tel": "+917208017597",
+ "whatsapp": null,
+ "email": null,
+ "rating": 5.0,
+ "review_count": 332,
+ "five_star_count": null,
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Kalyan+Dental+Clinic+Kalyan+West",
+ "maps_embed": null,
+ "site_url": "https://kalyan-dental-clinic-ashen.vercel.app",
+ "hours": [
+  {
+   "days": "Monday – Saturday",
+   "time": "10:00 AM – 2:00 PM, 6:00 – 11:30 PM"
+  },
+  {
+   "days": "Sunday",
+   "time": "Closed"
+  }
+ ],
+ "hours_summary": "Mon–Sat 10 AM–2 PM & 6–11:30 PM · Sun Closed",
+ "open_hours": {
+  "1": [
+   [
+    10,
+    14
+   ],
+   [
+    18,
+    23.5
+   ]
+  ],
+  "2": [
+   [
+    10,
+    14
+   ],
+   [
+    18,
+    23.5
+   ]
+  ],
+  "3": [
+   [
+    10,
+    14
+   ],
+   [
+    18,
+    23.5
+   ]
+  ],
+  "4": [
+   [
+    10,
+    14
+   ],
+   [
+    18,
+    23.5
+   ]
+  ],
+  "5": [
+   [
+    10,
+    14
+   ],
+   [
+    18,
+    23.5
+   ]
+  ],
+  "6": [
+   [
+    10,
+    14
+   ],
+   [
+    18,
+    23.5
+   ]
+  ]
+ },
+ "doctor": {
+  "name": "Dr. Sabina",
+  "role": "Dental Surgeon",
+  "qualifications": "BDS, Government Dental College and Hospital, Mumbai",
+  "bio": [
+   "Dr. Sabina has led Kalyan Dental Clinic since it was established in 2004, building a family practice on Syndicate Murbad Road that patients describe as professional, knowledgeable and friendly.",
+   "Her listed areas of emphasis include general family dentistry, cosmetic dentistry, root canal treatment, dental implants, dentures, gum treatment, scaling, teeth whitening, child dentistry, extractions including wisdom tooth removal, smile design and orthodontics."
+  ],
+  "focus": [
+   "Root Canal Treatment",
+   "Dental Implants",
+   "Cosmetic Dentistry",
+   "Wisdom Tooth Removal"
+  ]
+ },
+ "languages": [],
+ "services_listed": [
+  "dental-implants",
+  "root-canal",
+  "braces-aligners",
+  "cleaning-whitening",
+  "cosmetic-smile-design",
+  "kids-dentistry",
+  "dentures",
+  "laser-dentistry",
+  "oral-surgery"
+ ],
+ "facilities": [
+  "Wheelchair accessible entrance",
+  "Wheelchair accessible seating"
+ ],
+ "consult_fee": "₹300",
+ "accent": {
+  "accent": "#b4232e",
+  "accent_d": "#8f1b24",
+  "accent_soft": "#fbe9ea",
+  "ink": "#2b0d10",
+  "ink_2": "#40161a",
+  "glow": "rgba(180,35,46,.22)"
+ },
+ "images": {
+  "hero": "real-01.jpg",
+  "about": "3845763.jpg",
+  "doctor": "4269362.jpg",
+  "gallery": [
+   "real-01.jpg",
+   "3845763.jpg",
+   "4269362.jpg",
+   "3845736.jpg",
+   "3881313.jpg",
+   "6627574.jpg",
+   "6812449.jpg",
+   "7788363.jpg"
+  ]
+ },
+ "copy": {
+  "hero_lines": [
+   "Two decades of *gentle dentistry*",
+   "in the heart of Kalyan West"
+  ],
+  "hero_sub": "Established in 2004 on Syndicate Murbad Road, Kalyan Dental Clinic pairs Dr. Sabina's long experience with careful explanations — so root canals, implants and family dental care feel calm, clear and unhurried.",
+  "why_intro": "A neighbourhood clinic Kalyan families have trusted since 2004.",
+  "why_points": [
+   [
+    "Since 2004",
+    "Over two decades serving Kalyan West from Deshmukh Bhavan, near Axis Bank on Syndicate Murbad Road."
+   ],
+   [
+    "Explained before treated",
+    "Patients repeatedly praise Dr. Sabina for clearing doubts and explaining options — including cap types and how long they last — before treatment begins."
+   ],
+   [
+    "Late evening hours",
+    "Open Monday to Saturday until 11:30 PM, so dental visits can fit after work and school."
+   ],
+   [
+    "Family-wide care",
+    "From child dentistry and cleaning to implants, dentures and wisdom tooth removal under one roof."
+   ]
+  ],
+  "about_intro": "Kalyan Dental Clinic, Deshmukh Bhavan, Syndicate Murbad Road.",
+  "about_paras": [
+   "Kalyan Dental Clinic was established in 2004 and is led by Dr. Sabina, a BDS graduate of Government Dental College and Hospital, Mumbai. The clinic sits in Deshmukh Bhavan near Axis Bank, next to Pai General Stores — a landmark most Kalyan West residents know.",
+   "The practice emphasises general family dentistry alongside cosmetic dentistry, root canal treatment, dental implants, dentures, gum treatment, scaling, teeth whitening, child dentistry, smile design and orthodontics. Reviewers consistently mention painless treatment, hygiene and follow-up care."
+  ],
+  "doctor_intro": "Dr. Sabina is recommended by patients for her professionalism, knowledge and friendly nature — and for explaining every step before she begins.",
+  "journey_intro": "From your first call to follow-up, here is how a visit to Kalyan Dental Clinic usually flows.",
+  "reviews_intro": "Real patient words from public listings for Kalyan Dental Clinic.",
+  "location_note": "Find us at Shop No. 2, Deshmukh Bhavan, near Axis Bank and next to Pai General Stores on Syndicate Murbad Road, Kalyan West.",
+  "footer_about": "Kalyan Dental Clinic — family, cosmetic and implant dentistry in Kalyan West since 2004, led by Dr. Sabina.",
+  "cta_title": "Tooth pain shouldn't wait till morning",
+  "cta_sub": "We are open till 11:30 PM, Monday to Saturday. Call to book your visit.",
+  "seo_title": "Kalyan Dental Clinic, Kalyan West | Dr. Sabina — Dentist Since 2004",
+  "seo_desc": "Kalyan Dental Clinic, Syndicate Murbad Road, Kalyan West. Dr. Sabina BDS. Root canal, implants, cosmetic & family dentistry. Open Mon–Sat till 11:30 PM. Call 072080 17597."
+ },
+ "reviews": [
+  {
+   "name": "Ketki",
+   "stars": 5,
+   "treatment": "Wisdom Tooth Extraction & Root Canal",
+   "text": "Smooth & caring treatment. I recently had my wisdom teeth extracted and root-canal treatment at Kalyan Dental Clinic while on blood-thinning medication. The clinic maintained excellent hygiene throughout, and the entire team was polite, professional, and incredibly caring."
+  },
+  {
+   "name": "Trishul K.",
+   "stars": 5,
+   "treatment": "Root Canal Treatment",
+   "text": "I was suffering from a severe toothache. I visited this clinic where I met Dr Sabina, who explained to me precisely and concisely the reason behind my toothache. Further, she successfully performed my root canal treatment also."
+  },
+  {
+   "name": "Shil G.",
+   "stars": 5,
+   "treatment": "Dental Treatment",
+   "text": "I had an excellent experience at Kalyan Dental clinic! Dr. Sabina was incredibly professional and took the time to explain every step of my treatment."
+  }
+ ],
+ "faqs": [
+  [
+   "Where exactly is Kalyan Dental Clinic located?",
+   "Shop No. 2, Deshmukh Bhavan, near Axis Bank, next to Pai General Stores, Syndicate Murbad Road, Kalyan West, Kalyan 421301."
+  ],
+  [
+   "What are the clinic timings?",
+   "Monday to Saturday, 10:00 AM – 2:00 PM and 6:00 – 11:30 PM. Sunday closed."
+  ],
+  [
+   "Since when is the clinic running?",
+   "Kalyan Dental Clinic was established in 2004 and is led by Dr. Sabina, BDS from Government Dental College and Hospital, Mumbai."
+  ],
+  [
+   "What is the consultation fee?",
+   "Public listings show a consultation fee of ₹300. Please confirm on call, as fees can change."
+  ],
+  [
+   "Do you treat children?",
+   "Yes, child dentistry is among the clinic's listed areas of emphasis, along with family dentistry, implants, root canal treatment and cosmetic dentistry."
+  ],
+  [
+   "Is the clinic wheelchair accessible?",
+   "Public listing data notes a wheelchair accessible entrance and seating. Call ahead so the team can assist you."
+  ]
+ ]
+}
